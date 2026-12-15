@@ -1,27 +1,28 @@
-📝 noteX
+# 📝 noteX (`Python-Flet`)
 
-Aplicativo de anotações moderno desenvolvido com Flet e Python.
-O noteX é um app multiplataforma para criação, organização e gerenciamento de notas de forma simples, rápida e intuitiva — com interface moderna, persistência local e sincronização futura via nuvem.
+Aplicativo de anotações multiplataforma desenvolvido com **Python**, **Flet** e **SQLite**.
 
-🚀 Recursos Principais
+## 🚀 Funcionalidades
+- ✍️ Criação, edição e exclusão completa de notas (CRUD)
+- 🗂️ Organização e filtro por tags personalizadas
+- 🔍 Busca instantânea em tempo real por título e conteúdo
+- 💾 Persistência local em SQLite com queries parametrizadas (`storage.py`)
+- 🌙 Alternância entre tema claro e escuro
 
-✍️ Criação e edição de notas com título e conteúdo em tempo real
+## ▶️ Como executar
+```bash
+git clone https://github.com/Carmonaag/Python-Flet.git
+cd Python-Flet
+pip install -r requirements.txt
+python NoteX.py
+```
 
-🗂️ Organização por categorias ou tags personalizadas
+## 🧪 Testes
+```bash
+pytest -q tests/
+```
 
-🔍 Busca instantânea entre notas existentes
-
-💾 Persistência local automática (usando SQLite ou JSON)
-
-🌙 Modo claro e escuro
-
-📱 Interface responsiva, compatível com desktop e PWA (Progressive Web App)
-
-☁️ Pronto para integração com banco de dados remoto (Firebase / Supabase)
-
-🧰 Tecnologias Utilizadas
-Tecnologia	Descrição
-Python 3.10+	Linguagem principal do projeto
-Flet	Framework para criação de apps web e desktop com Python
-SQLite / JSON	Armazenamento local das notas
-Flet Routing & Controls	Navegação e componentes da interface
+## 📁 Estrutura
+- `NoteX.py` — interface Flet (cards responsivos, busca, filtro por tag, diálogos e tema claro/escuro)
+- `storage.py` — camada de persistência SQLite (`NoteStore`, `Note`)
+- `tests/test_storage.py` — testes unitários de CRUD, validação e busca
